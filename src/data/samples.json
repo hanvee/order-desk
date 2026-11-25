@@ -1,0 +1,199 @@
+{
+  "label": "Contoh fiktif / Fictional sample",
+  "orders": [
+    {
+      "id": "00000000-0000-4000-8003-000000000001",
+      "sample_number": 1,
+      "source_label": "Sample 1",
+      "subtitle": "The customer used our product codes.",
+      "source_type": "typed_pdf",
+      "source_file": "/samples/sample-1-pt-gedung-rapi.pdf",
+      "customer_key": "pt gedung rapi",
+      "customer_name": "PT Gedung Rapi",
+      "po_number": "GR/PO/2026/0141",
+      "po_date": "2026-11-12",
+      "printed_total": 9486000,
+      "computed_total": 9486000,
+      "notes": null,
+      "status": "draft",
+      "raw_extraction": {
+        "customer_name": "PT Gedung Rapi",
+        "po_number": "GR/PO/2026/0141",
+        "po_date": "12 Nov 2026",
+        "currency": "IDR",
+        "printed_total": "9,486,000",
+        "notes": null,
+        "lines": [
+          { "code": "CBL-NYM-215", "item_text": "Kabel NYM 2x1.5", "qty": "10", "unit": "roll", "unit_price": "485,000", "line_total": "4,850,000", "page": 1, "box": [310, 75, 345, 925] },
+          { "code": "MCB-1P-10", "item_text": "MCB 10A", "qty": "24", "unit": "pcs", "unit_price": "52,000", "line_total": "1,248,000", "page": 1, "box": [350, 75, 385, 925] },
+          { "code": "SKT-1G", "item_text": "Saklar tunggal", "qty": "40", "unit": "pcs", "unit_price": "18,500", "line_total": "740,000", "page": 1, "box": [390, 75, 425, 925] },
+          { "code": "STK-ARD-1G", "item_text": "Stop kontak arde", "qty": "40", "unit": "pcs", "unit_price": "21,000", "line_total": "840,000", "page": 1, "box": [430, 75, 465, 925] },
+          { "code": "BOX-MCB-4", "item_text": "Box MCB 4 grup", "qty": "6", "unit": "pcs", "unit_price": "68,000", "line_total": "408,000", "page": 1, "box": [470, 75, 505, 925] },
+          { "code": "PIP-CND-20", "item_text": "Pipa conduit 20mm", "qty": "100", "unit": "batang", "unit_price": "14,000", "line_total": "1,400,000", "page": 1, "box": [510, 75, 545, 925] }
+        ]
+      },
+      "lines": [
+        { "id": "00000000-0000-4000-8004-000000000101", "line_no": 1, "raw_code": "CBL-NYM-215", "raw_item_text": "Kabel NYM 2x1.5", "raw_qty": "10", "raw_unit": "roll", "raw_unit_price": "485,000", "raw_line_total": "4,850,000", "qty": 10, "unit": "roll", "unit_price": 485000, "line_total": 4850000, "product_id": "00000000-0000-4000-8001-000000000001", "sku": "CBL-NYM-215", "product_name": "Kabel NYM 2 x 1.5 mm², 50 m", "match_layer": "exact", "match_score": 1.0, "state": "matched", "reasons": [], "source_page": 1, "source_box": [310, 75, 345, 925], "approved": false, "follow_up": false, "follow_up_note": null },
+        { "id": "00000000-0000-4000-8004-000000000102", "line_no": 2, "raw_code": "MCB-1P-10", "raw_item_text": "MCB 10A", "raw_qty": "24", "raw_unit": "pcs", "raw_unit_price": "52,000", "raw_line_total": "1,248,000", "qty": 24, "unit": "pcs", "unit_price": 52000, "line_total": 1248000, "product_id": "00000000-0000-4000-8001-000000000012", "sku": "MCB-1P-10", "product_name": "MCB 1 pole 10 A", "match_layer": "exact", "match_score": 1.0, "state": "matched", "reasons": [], "source_page": 1, "source_box": [350, 75, 385, 925], "approved": false, "follow_up": false, "follow_up_note": null },
+        { "id": "00000000-0000-4000-8004-000000000103", "line_no": 3, "raw_code": "SKT-1G", "raw_item_text": "Saklar tunggal", "raw_qty": "40", "raw_unit": "pcs", "raw_unit_price": "18,500", "raw_line_total": "740,000", "qty": 40, "unit": "pcs", "unit_price": 18500, "line_total": 740000, "product_id": "00000000-0000-4000-8001-000000000008", "sku": "SKT-1G", "product_name": "Saklar tunggal inbow", "match_layer": "exact", "match_score": 1.0, "state": "matched", "reasons": [], "source_page": 1, "source_box": [390, 75, 425, 925], "approved": false, "follow_up": false, "follow_up_note": null },
+        { "id": "00000000-0000-4000-8004-000000000104", "line_no": 4, "raw_code": "STK-ARD-1G", "raw_item_text": "Stop kontak arde", "raw_qty": "40", "raw_unit": "pcs", "raw_unit_price": "21,000", "raw_line_total": "840,000", "qty": 40, "unit": "pcs", "unit_price": 21000, "line_total": 840000, "product_id": "00000000-0000-4000-8001-000000000010", "sku": "STK-ARD-1G", "product_name": "Stop kontak arde inbow", "match_layer": "exact", "match_score": 1.0, "state": "matched", "reasons": [], "source_page": 1, "source_box": [430, 75, 465, 925], "approved": false, "follow_up": false, "follow_up_note": null },
+        { "id": "00000000-0000-4000-8004-000000000105", "line_no": 5, "raw_code": "BOX-MCB-4", "raw_item_text": "Box MCB 4 grup", "raw_qty": "6", "raw_unit": "pcs", "raw_unit_price": "68,000", "raw_line_total": "408,000", "qty": 6, "unit": "pcs", "unit_price": 68000, "line_total": 408000, "product_id": "00000000-0000-4000-8001-000000000014", "sku": "BOX-MCB-4", "product_name": "Box MCB 4 grup", "match_layer": "exact", "match_score": 1.0, "state": "matched", "reasons": [], "source_page": 1, "source_box": [470, 75, 505, 925], "approved": false, "follow_up": false, "follow_up_note": null },
+        { "id": "00000000-0000-4000-8004-000000000106", "line_no": 6, "raw_code": "PIP-CND-20", "raw_item_text": "Pipa conduit 20mm", "raw_qty": "100", "raw_unit": "batang", "raw_unit_price": "14,000", "raw_line_total": "1,400,000", "qty": 100, "unit": "batang", "unit_price": 14000, "line_total": 1400000, "product_id": "00000000-0000-4000-8001-000000000015", "sku": "PIP-CND-20", "product_name": "Pipa conduit PVC 20 mm, 4 m", "match_layer": "exact", "match_score": 1.0, "state": "matched", "reasons": [], "source_page": 1, "source_box": [510, 75, 545, 925], "approved": false, "follow_up": false, "follow_up_note": null }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8003-000000000002",
+      "sample_number": 2,
+      "source_label": "Sample 2",
+      "subtitle": "A tilted scan with a math error.",
+      "source_type": "scanned_pdf",
+      "source_file": "/samples/sample-2-cv-bengkel-terang-scan.pdf",
+      "customer_key": "cv bengkel terang",
+      "customer_name": "CV Bengkel Terang",
+      "po_number": "0087/BT/XI/26",
+      "po_date": "2026-11-14",
+      "printed_total": 3783000,
+      "computed_total": 3603000,
+      "notes": null,
+      "status": "draft",
+      "raw_extraction": {
+        "customer_name": "CV Bengkel Terang",
+        "po_number": "0087/BT/XI/26",
+        "po_date": "14 Nov 2026",
+        "currency": "IDR",
+        "printed_total": "3.783.000",
+        "notes": null,
+        "lines": [
+          { "code": null, "item_text": "Lampu LED 9 Watt putih", "qty": "50", "unit": "pcs", "unit_price": "22.000", "line_total": "1.100.000", "page": 1, "box": [330, 80, 365, 910] },
+          { "code": null, "item_text": "LED Tube T8 18W 120cm", "qty": "30", "unit": "pcs", "unit_price": "45.000", "line_total": "1.530.000", "page": 1, "box": [370, 80, 405, 910] },
+          { "code": null, "item_text": "MCB 16A 1P", "qty": "12", "unit": "pcs", "unit_price": "54.000", "line_total": "648.000", "page": 1, "box": [410, 80, 445, 910] },
+          { "code": null, "item_text": "Isolasi hitam", "qty": "20", "unit": "rol", "unit_price": "6.500", "line_total": "130.000", "page": 1, "box": [450, 80, 485, 910] },
+          { "code": null, "item_text": "Fitting plafon E27", "qty": "50", "unit": "pcs", "unit_price": "7.500", "line_total": "375.000", "page": 1, "box": [490, 80, 525, 910] }
+        ]
+      },
+      "lines": [
+        { "id": "00000000-0000-4000-8004-000000000201", "line_no": 1, "raw_code": null, "raw_item_text": "Lampu LED 9 Watt putih", "raw_qty": "50", "raw_unit": "pcs", "raw_unit_price": "22.000", "raw_line_total": "1.100.000", "qty": 50, "unit": "pcs", "unit_price": 22000, "line_total": 1100000, "product_id": "00000000-0000-4000-8001-000000000005", "sku": "LMP-LED-09", "product_name": "Lampu LED bulb 9 W, putih", "match_layer": "similarity", "match_score": 0.94, "state": "matched", "reasons": [], "source_page": 1, "source_box": [330, 80, 365, 910], "approved": false, "follow_up": false, "follow_up_note": null },
+        { "id": "00000000-0000-4000-8004-000000000202", "line_no": 2, "raw_code": null, "raw_item_text": "LED Tube T8 18W 120cm", "raw_qty": "30", "raw_unit": "pcs", "raw_unit_price": "45.000", "raw_line_total": "1.530.000", "qty": 30, "unit": "pcs", "unit_price": 45000, "line_total": 1530000, "product_id": "00000000-0000-4000-8001-000000000007", "sku": "LMP-TL-18", "product_name": "Lampu LED tube T8 18 W, 120 cm", "match_layer": "similarity", "match_score": 0.95, "state": "error", "reasons": ["Line total Rp1.530.000 ≠ 30 × Rp45.000 = Rp1.350.000. Two digits look swapped."], "source_page": 1, "source_box": [370, 80, 405, 910], "approved": false, "follow_up": false, "follow_up_note": null },
+        { "id": "00000000-0000-4000-8004-000000000203", "line_no": 3, "raw_code": null, "raw_item_text": "MCB 16A 1P", "raw_qty": "12", "raw_unit": "pcs", "raw_unit_price": "54.000", "raw_line_total": "648.000", "qty": 12, "unit": "pcs", "unit_price": 54000, "line_total": 648000, "product_id": "00000000-0000-4000-8001-000000000013", "sku": "MCB-1P-16", "product_name": "MCB 1 pole 16 A", "match_layer": "similarity", "match_score": 0.93, "state": "matched", "reasons": [], "source_page": 1, "source_box": [410, 80, 445, 910], "approved": false, "follow_up": false, "follow_up_note": null },
+        { "id": "00000000-0000-4000-8004-000000000204", "line_no": 4, "raw_code": null, "raw_item_text": "Isolasi hitam", "raw_qty": "20", "raw_unit": "rol", "raw_unit_price": "6.500", "raw_line_total": "130.000", "qty": 20, "unit": "roll", "unit_price": 6500, "line_total": 130000, "product_id": "00000000-0000-4000-8001-000000000017", "sku": "ISO-TAP-BK", "product_name": "Isolasi listrik hitam, 10 m", "match_layer": "similarity", "match_score": 0.92, "state": "matched", "reasons": ["Unit normalised: rol = roll"], "source_page": 1, "source_box": [450, 80, 485, 910], "approved": false, "follow_up": false, "follow_up_note": null },
+        { "id": "00000000-0000-4000-8004-000000000205", "line_no": 5, "raw_code": null, "raw_item_text": "Fitting plafon E27", "raw_qty": "50", "raw_unit": "pcs", "raw_unit_price": "7.500", "raw_line_total": "375.000", "qty": 50, "unit": "pcs", "unit_price": 7500, "line_total": 375000, "product_id": "00000000-0000-4000-8001-000000000018", "sku": "FIT-E27-PL", "product_name": "Fitting lampu E27 plafon", "match_layer": "similarity", "match_score": 0.95, "state": "matched", "reasons": [], "source_page": 1, "source_box": [490, 80, 525, 910], "approved": false, "follow_up": false, "follow_up_note": null }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8003-000000000003",
+      "sample_number": 3,
+      "source_label": "Sample 3",
+      "subtitle": "Handwritten. One number is smudged.",
+      "source_type": "photo",
+      "source_file": "/samples/sample-3-toko-sumber-listrik-photo.png",
+      "customer_key": "toko sumber listrik",
+      "customer_name": "Toko Sumber Listrik",
+      "po_number": null,
+      "po_date": "2026-11-15",
+      "printed_total": null,
+      "computed_total": 1846000,
+      "notes": null,
+      "status": "draft",
+      "raw_extraction": {
+        "customer_name": "Toko Sumber Listrik",
+        "po_number": null,
+        "po_date": "15/11",
+        "currency": "IDR",
+        "printed_total": null,
+        "notes": null,
+        "lines": [
+          { "code": null, "item_text": "Kabel NYA 1,5", "qty": "5", "unit": "rol", "unit_price": null, "line_total": null, "page": 1, "box": [240, 120, 300, 840] },
+          { "code": null, "item_text": "Klem pipa 20", "qty": "2", "unit": "dus", "unit_price": null, "line_total": null, "page": 1, "box": [315, 120, 375, 840] },
+          { "code": null, "item_text": "Saklar ganda", "qty": null, "unit": null, "unit_price": null, "line_total": null, "page": 1, "box": [390, 120, 450, 840] },
+          { "code": null, "item_text": "Fisher S6", "qty": "3", "unit": "dus", "unit_price": null, "line_total": null, "page": 1, "box": [465, 120, 525, 840] },
+          { "code": null, "item_text": "Lampu 12W", "qty": "2", "unit": "lusin", "unit_price": null, "line_total": null, "page": 1, "box": [540, 120, 600, 840] }
+        ]
+      },
+      "lines": [
+        { "id": "00000000-0000-4000-8004-000000000301", "line_no": 1, "raw_code": null, "raw_item_text": "Kabel NYA 1,5", "raw_qty": "5", "raw_unit": "rol", "raw_unit_price": null, "raw_line_total": null, "qty": 5, "unit": "roll", "unit_price": 210000, "line_total": 1050000, "product_id": "00000000-0000-4000-8001-000000000004", "sku": "CBL-NYA-150", "product_name": "Kabel NYA 1.5 mm², 50 m", "match_layer": "similarity", "match_score": 0.91, "state": "matched", "reasons": ["Price from catalogue"], "source_page": 1, "source_box": [240, 120, 300, 840], "approved": false, "follow_up": false, "follow_up_note": null },
+        { "id": "00000000-0000-4000-8004-000000000302", "line_no": 2, "raw_code": null, "raw_item_text": "Klem pipa 20", "raw_qty": "2", "raw_unit": "dus", "raw_unit_price": null, "raw_line_total": null, "qty": 2, "unit": "box", "unit_price": 35000, "line_total": 70000, "product_id": "00000000-0000-4000-8001-000000000016", "sku": "KLM-PIP-20", "product_name": "Klem pipa 20 mm", "match_layer": "similarity", "match_score": 0.92, "state": "matched", "reasons": ["dus = box", "Price from catalogue"], "source_page": 1, "source_box": [315, 120, 375, 840], "approved": false, "follow_up": false, "follow_up_note": null },
+        { "id": "00000000-0000-4000-8004-000000000303", "line_no": 3, "raw_code": null, "raw_item_text": "Saklar ganda", "raw_qty": null, "raw_unit": null, "raw_unit_price": null, "raw_line_total": null, "qty": null, "unit": "pcs", "unit_price": 24000, "line_total": null, "product_id": "00000000-0000-4000-8001-000000000009", "sku": "SKT-2G", "product_name": "Saklar ganda inbow", "match_layer": "similarity", "match_score": 0.94, "state": "unsure", "reasons": ["Quantity is unreadable. Please type it or mark Ask customer."], "source_page": 1, "source_box": [390, 120, 450, 840], "approved": false, "follow_up": false, "follow_up_note": null },
+        { "id": "00000000-0000-4000-8004-000000000304", "line_no": 4, "raw_code": null, "raw_item_text": "Fisher S6", "raw_qty": "3", "raw_unit": "dus", "raw_unit_price": null, "raw_line_total": null, "qty": 3, "unit": "box", "unit_price": 18000, "line_total": 54000, "product_id": "00000000-0000-4000-8001-000000000019", "sku": "FSH-S6-100", "product_name": "Fisher plastik S6", "match_layer": "similarity", "match_score": 0.93, "state": "matched", "reasons": ["dus = box", "Price from catalogue"], "source_page": 1, "source_box": [465, 120, 525, 840], "approved": false, "follow_up": false, "follow_up_note": null },
+        { "id": "00000000-0000-4000-8004-000000000305", "line_no": 5, "raw_code": null, "raw_item_text": "Lampu 12W", "raw_qty": "2", "raw_unit": "lusin", "raw_unit_price": null, "raw_line_total": null, "qty": 24, "unit": "pcs", "unit_price": 28000, "line_total": 672000, "product_id": "00000000-0000-4000-8001-000000000006", "sku": "LMP-LED-12", "product_name": "Lampu LED bulb 12 W, putih", "match_layer": "similarity", "match_score": 0.89, "state": "unsure", "reasons": ["2 lusin → 24 pcs. Confirm unit."], "source_page": 1, "source_box": [540, 120, 600, 840], "approved": false, "follow_up": false, "follow_up_note": null }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8003-000000000004",
+      "sample_number": 4,
+      "source_label": "Sample 4",
+      "subtitle": "Short names and a unit change.",
+      "source_type": "whatsapp_text",
+      "source_file": "/samples/sample-4-toko-budi-whatsapp.txt",
+      "customer_key": "toko budi elektrik",
+      "customer_name": "Toko Budi Elektrik",
+      "po_number": null,
+      "po_date": "2026-11-16",
+      "printed_total": null,
+      "computed_total": 6125000,
+      "notes": "tolong kirim besok ya, makasih",
+      "status": "draft",
+      "raw_extraction": {
+        "customer_name": "Toko Budi Elektrik",
+        "po_number": null,
+        "po_date": "16 Nov 2026",
+        "currency": "IDR",
+        "printed_total": null,
+        "notes": "tolong kirim besok ya, makasih",
+        "raw_text": "Pagi pak, mau order ya\nkabel nym 2x1.5 5 rol\nnym 3x2,5 2 rol\nmcb 10a 10 bh\nstop kontak arde 20 pcs\nlampu led 9w 3 dus\ntolong kirim besok ya, makasih",
+        "lines": [
+          { "code": null, "item_text": "kabel nym 2x1.5", "qty": "5", "unit": "rol", "unit_price": null, "line_total": null, "page": 1, "box": null },
+          { "code": null, "item_text": "nym 3x2,5", "qty": "2", "unit": "rol", "unit_price": null, "line_total": null, "page": 1, "box": null },
+          { "code": null, "item_text": "mcb 10a", "qty": "10", "unit": "bh", "unit_price": null, "line_total": null, "page": 1, "box": null },
+          { "code": null, "item_text": "stop kontak arde", "qty": "20", "unit": "pcs", "unit_price": null, "line_total": null, "page": 1, "box": null },
+          { "code": null, "item_text": "lampu led 9w", "qty": "3", "unit": "dus", "unit_price": null, "line_total": null, "page": 1, "box": null }
+        ]
+      },
+      "lines": [
+        { "id": "00000000-0000-4000-8004-000000000401", "line_no": 1, "raw_code": null, "raw_item_text": "kabel nym 2x1.5", "raw_qty": "5", "raw_unit": "rol", "raw_unit_price": null, "raw_line_total": null, "qty": 5, "unit": "roll", "unit_price": 485000, "line_total": 2425000, "product_id": "00000000-0000-4000-8001-000000000001", "sku": "CBL-NYM-215", "product_name": "Kabel NYM 2 x 1.5 mm², 50 m", "match_layer": "similarity", "match_score": 0.78, "state": "unsure", "reasons": ["Close to CBL-NYM-225 and CBL-NYA-150 too. Confirm product."], "source_page": 1, "source_box": null, "approved": false, "follow_up": false, "follow_up_note": null },
+        { "id": "00000000-0000-4000-8004-000000000402", "line_no": 2, "raw_code": null, "raw_item_text": "nym 3x2,5", "raw_qty": "2", "raw_unit": "rol", "raw_unit_price": null, "raw_line_total": null, "qty": 2, "unit": "roll", "unit_price": 1050000, "line_total": 2100000, "product_id": "00000000-0000-4000-8001-000000000003", "sku": "CBL-NYM-325", "product_name": "Kabel NYM 3 x 2.5 mm², 50 m", "match_layer": "similarity", "match_score": 0.81, "state": "unsure", "reasons": ["Short text. Also close to CBL-NYM-225."], "source_page": 1, "source_box": null, "approved": false, "follow_up": false, "follow_up_note": null },
+        { "id": "00000000-0000-4000-8004-000000000403", "line_no": 3, "raw_code": null, "raw_item_text": "mcb 10a", "raw_qty": "10", "raw_unit": "bh", "raw_unit_price": null, "raw_line_total": null, "qty": 10, "unit": "pcs", "unit_price": 52000, "line_total": 520000, "product_id": "00000000-0000-4000-8001-000000000012", "sku": "MCB-1P-10", "product_name": "MCB 1 pole 10 A", "match_layer": "similarity", "match_score": 0.93, "state": "matched", "reasons": ["bh read as pcs"], "source_page": 1, "source_box": null, "approved": false, "follow_up": false, "follow_up_note": null },
+        { "id": "00000000-0000-4000-8004-000000000404", "line_no": 4, "raw_code": null, "raw_item_text": "stop kontak arde", "raw_qty": "20", "raw_unit": "pcs", "raw_unit_price": null, "raw_line_total": null, "qty": 20, "unit": "pcs", "unit_price": 21000, "line_total": 420000, "product_id": "00000000-0000-4000-8001-000000000010", "sku": "STK-ARD-1G", "product_name": "Stop kontak arde inbow", "match_layer": "similarity", "match_score": 0.95, "state": "matched", "reasons": [], "source_page": 1, "source_box": null, "approved": false, "follow_up": false, "follow_up_note": null },
+        { "id": "00000000-0000-4000-8004-000000000405", "line_no": 5, "raw_code": null, "raw_item_text": "lampu led 9w", "raw_qty": "3", "raw_unit": "dus", "raw_unit_price": null, "raw_line_total": null, "qty": 30, "unit": "pcs", "unit_price": 22000, "line_total": 660000, "product_id": "00000000-0000-4000-8001-000000000005", "sku": "LMP-LED-09", "product_name": "Lampu LED bulb 9 W, putih", "match_layer": "similarity", "match_score": 0.88, "state": "unsure", "reasons": ["3 dus → 30 pcs (1 box = 10 pcs). Confirm unit."], "source_page": 1, "source_box": null, "approved": false, "follow_up": false, "follow_up_note": null }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8003-000000000005",
+      "sample_number": 5,
+      "source_label": "Sample 5",
+      "subtitle": "Same customer, one week later.",
+      "source_type": "whatsapp_text",
+      "source_file": "/samples/sample-5-toko-budi-repeat-whatsapp.txt",
+      "customer_key": "toko budi elektrik",
+      "customer_name": "Toko Budi Elektrik",
+      "po_number": null,
+      "po_date": "2026-11-23",
+      "printed_total": null,
+      "computed_total": 7847000,
+      "notes": null,
+      "status": "draft",
+      "raw_extraction": {
+        "customer_name": "Toko Budi Elektrik",
+        "po_number": null,
+        "po_date": "23 Nov 2026",
+        "currency": "IDR",
+        "printed_total": null,
+        "notes": null,
+        "raw_text": "pak order lagi ya\nkabel nym 2x1.5 8 rol\nnym 3x2,5 3 rol\nlampu led 9w 2 dus\nmcb 10a 6 bh\nisolasi 10 rol",
+        "lines": [
+          { "code": null, "item_text": "kabel nym 2x1.5", "qty": "8", "unit": "rol", "unit_price": null, "line_total": null, "page": 1, "box": null },
+          { "code": null, "item_text": "nym 3x2,5", "qty": "3", "unit": "rol", "unit_price": null, "line_total": null, "page": 1, "box": null },
+          { "code": null, "item_text": "lampu led 9w", "qty": "2", "unit": "dus", "unit_price": null, "line_total": null, "page": 1, "box": null },
+          { "code": null, "item_text": "mcb 10a", "qty": "6", "unit": "bh", "unit_price": null, "line_total": null, "page": 1, "box": null },
+          { "code": null, "item_text": "isolasi", "qty": "10", "unit": "rol", "unit_price": null, "line_total": null, "page": 1, "box": null }
+        ]
+      },
+      "lines": [
+        { "id": "00000000-0000-4000-8004-000000000501", "line_no": 1, "raw_code": null, "raw_item_text": "kabel nym 2x1.5", "raw_qty": "8", "raw_unit": "rol", "raw_unit_price": null, "raw_line_total": null, "qty": 8, "unit": "roll", "unit_price": 485000, "line_total": 3880000, "product_id": "00000000-0000-4000-8001-000000000001", "sku": "CBL-NYM-215", "product_name": "Kabel NYM 2 x 1.5 mm², 50 m", "match_layer": "similarity", "match_score": 0.78, "state": "unsure", "reasons": ["Confirm Sample 4 first, then come back."], "source_page": 1, "source_box": null, "approved": false, "follow_up": false, "follow_up_note": null },
+        { "id": "00000000-0000-4000-8004-000000000502", "line_no": 2, "raw_code": null, "raw_item_text": "nym 3x2,5", "raw_qty": "3", "raw_unit": "rol", "raw_unit_price": null, "raw_line_total": null, "qty": 3, "unit": "roll", "unit_price": 1050000, "line_total": 3150000, "product_id": "00000000-0000-4000-8001-000000000003", "sku": "CBL-NYM-325", "product_name": "Kabel NYM 3 x 2.5 mm², 50 m", "match_layer": "similarity", "match_score": 0.81, "state": "unsure", "reasons": ["Confirm Sample 4 first, then come back."], "source_page": 1, "source_box": null, "approved": false, "follow_up": false, "follow_up_note": null },
+        { "id": "00000000-0000-4000-8004-000000000503", "line_no": 3, "raw_code": null, "raw_item_text": "lampu led 9w", "raw_qty": "2", "raw_unit": "dus", "raw_unit_price": null, "raw_line_total": null, "qty": 20, "unit": "pcs", "unit_price": 22000, "line_total": 440000, "product_id": "00000000-0000-4000-8001-000000000005", "sku": "LMP-LED-09", "product_name": "Lampu LED bulb 9 W, putih", "match_layer": "similarity", "match_score": 0.88, "state": "unsure", "reasons": ["2 dus → 20 pcs (1 box = 10 pcs). Confirm Sample 4 first."], "source_page": 1, "source_box": null, "approved": false, "follow_up": false, "follow_up_note": null },
+        { "id": "00000000-0000-4000-8004-000000000504", "line_no": 4, "raw_code": null, "raw_item_text": "mcb 10a", "raw_qty": "6", "raw_unit": "bh", "raw_unit_price": null, "raw_line_total": null, "qty": 6, "unit": "pcs", "unit_price": 52000, "line_total": 312000, "product_id": "00000000-0000-4000-8001-000000000012", "sku": "MCB-1P-10", "product_name": "MCB 1 pole 10 A", "match_layer": "similarity", "match_score": 0.93, "state": "matched", "reasons": ["bh read as pcs"], "source_page": 1, "source_box": null, "approved": false, "follow_up": false, "follow_up_note": null },
+        { "id": "00000000-0000-4000-8004-000000000505", "line_no": 5, "raw_code": null, "raw_item_text": "isolasi", "raw_qty": "10", "raw_unit": "rol", "raw_unit_price": null, "raw_line_total": null, "qty": 10, "unit": "roll", "unit_price": 6500, "line_total": 65000, "product_id": "00000000-0000-4000-8001-000000000017", "sku": "ISO-TAP-BK", "product_name": "Isolasi listrik hitam, 10 m", "match_layer": "similarity", "match_score": 0.91, "state": "matched", "reasons": ["rol read as roll"], "source_page": 1, "source_box": null, "approved": false, "follow_up": false, "follow_up_note": null }
+      ]
+    }
+  ]
+}

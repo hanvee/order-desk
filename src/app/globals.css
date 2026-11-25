@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+:root {
+  --n50: #fafafa;
+  --n100: #f4f4f5;
+  --n200: #e4e4e7;
+  --n400: #a1a1aa;
+  --n600: #52525b;
+  --n900: #18181b;
+  --acc: #4f46e5;
+  --acc-tint: #f1f1fe;
+
+  --ok-bg: #eef6f1;
+  --ok-bd: #cfe5d8;
+  --ok-tx: #1f7a4d;
+  --ok-dot: #3e9b6b;
+
+  --un-bg: #fbf4e4;
+  --un-bd: #eeddb5;
+  --un-tx: #8a5a00;
+  --un-dot: #c98a12;
+
+  --er-bg: #fbeeeC;
+  --er-bd: #f0cfcb;
+  --er-tx: #b3261e;
+  --er-dot: #d6453b;
+
+  --ask-bg: #f2effa;
+  --ask-bd: #dcd4f2;
+  --ask-tx: #5b45b0;
+  --ask-dot: #7c66d1;
+}
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  background: var(--n50);
+  color: var(--n900);
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  font-feature-settings: "cv11", "tnum", "calt" 0;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+}
+
+.mono-num {
+  font-family: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.row-marker {
+  position: relative;
+}
+
+.row-marker::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+}
+
+.row-marker-unsure::before {
+  background: var(--un-dot);
+}
+
+.row-marker-error::before {
+  background: var(--er-dot);
+}
+
+.row-marker-ask::before {
+  background: var(--ask-dot);
+}

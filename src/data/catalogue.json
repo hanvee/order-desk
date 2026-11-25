@@ -1,0 +1,194 @@
+{
+  "label": "Contoh fiktif / Fictional sample",
+  "distributor": {
+    "name": "PT Terang Contoh Elektrik",
+    "city": "Jakarta",
+    "note": "Fictional electrical and hardware supplier. Prices in IDR, per sell unit, before PPN."
+  },
+  "unitSynonyms": {
+    "pcs": "pcs",
+    "bh": "pcs",
+    "buah": "pcs",
+    "rol": "roll",
+    "roll": "roll",
+    "dus": "box",
+    "box": "box",
+    "kotak": "box",
+    "btg": "batang",
+    "batang": "batang",
+    "lusin": "12_pcs"
+  },
+  "products": [
+    {
+      "id": "00000000-0000-4000-8001-000000000001",
+      "sku": "CBL-NYM-215",
+      "name": "Kabel NYM 2 x 1.5 mm², 50 m",
+      "sell_unit": "roll",
+      "pack_size": null,
+      "pack_note": null,
+      "price_idr": 485000
+    },
+    {
+      "id": "00000000-0000-4000-8001-000000000002",
+      "sku": "CBL-NYM-225",
+      "name": "Kabel NYM 2 x 2.5 mm², 50 m",
+      "sell_unit": "roll",
+      "pack_size": null,
+      "pack_note": null,
+      "price_idr": 735000
+    },
+    {
+      "id": "00000000-0000-4000-8001-000000000003",
+      "sku": "CBL-NYM-325",
+      "name": "Kabel NYM 3 x 2.5 mm², 50 m",
+      "sell_unit": "roll",
+      "pack_size": null,
+      "pack_note": null,
+      "price_idr": 1050000
+    },
+    {
+      "id": "00000000-0000-4000-8001-000000000004",
+      "sku": "CBL-NYA-150",
+      "name": "Kabel NYA 1.5 mm², 50 m",
+      "sell_unit": "roll",
+      "pack_size": null,
+      "pack_note": null,
+      "price_idr": 210000
+    },
+    {
+      "id": "00000000-0000-4000-8001-000000000005",
+      "sku": "LMP-LED-09",
+      "name": "Lampu LED bulb 9 W, putih",
+      "sell_unit": "pcs",
+      "pack_size": 10,
+      "pack_note": "1 box = 10 pcs",
+      "price_idr": 22000
+    },
+    {
+      "id": "00000000-0000-4000-8001-000000000006",
+      "sku": "LMP-LED-12",
+      "name": "Lampu LED bulb 12 W, putih",
+      "sell_unit": "pcs",
+      "pack_size": 10,
+      "pack_note": "1 box = 10 pcs",
+      "price_idr": 28000
+    },
+    {
+      "id": "00000000-0000-4000-8001-000000000007",
+      "sku": "LMP-TL-18",
+      "name": "Lampu LED tube T8 18 W, 120 cm",
+      "sell_unit": "pcs",
+      "pack_size": null,
+      "pack_note": null,
+      "price_idr": 45000
+    },
+    {
+      "id": "00000000-0000-4000-8001-000000000008",
+      "sku": "SKT-1G",
+      "name": "Saklar tunggal inbow",
+      "sell_unit": "pcs",
+      "pack_size": null,
+      "pack_note": null,
+      "price_idr": 18500
+    },
+    {
+      "id": "00000000-0000-4000-8001-000000000009",
+      "sku": "SKT-2G",
+      "name": "Saklar ganda inbow",
+      "sell_unit": "pcs",
+      "pack_size": null,
+      "pack_note": null,
+      "price_idr": 24000
+    },
+    {
+      "id": "00000000-0000-4000-8001-000000000010",
+      "sku": "STK-ARD-1G",
+      "name": "Stop kontak arde inbow",
+      "sell_unit": "pcs",
+      "pack_size": null,
+      "pack_note": null,
+      "price_idr": 21000
+    },
+    {
+      "id": "00000000-0000-4000-8001-000000000011",
+      "sku": "MCB-1P-06",
+      "name": "MCB 1 pole 6 A",
+      "sell_unit": "pcs",
+      "pack_size": null,
+      "pack_note": null,
+      "price_idr": 52000
+    },
+    {
+      "id": "00000000-0000-4000-8001-000000000012",
+      "sku": "MCB-1P-10",
+      "name": "MCB 1 pole 10 A",
+      "sell_unit": "pcs",
+      "pack_size": null,
+      "pack_note": null,
+      "price_idr": 52000
+    },
+    {
+      "id": "00000000-0000-4000-8001-000000000013",
+      "sku": "MCB-1P-16",
+      "name": "MCB 1 pole 16 A",
+      "sell_unit": "pcs",
+      "pack_size": null,
+      "pack_note": null,
+      "price_idr": 54000
+    },
+    {
+      "id": "00000000-0000-4000-8001-000000000014",
+      "sku": "BOX-MCB-4",
+      "name": "Box MCB 4 grup",
+      "sell_unit": "pcs",
+      "pack_size": null,
+      "pack_note": null,
+      "price_idr": 68000
+    },
+    {
+      "id": "00000000-0000-4000-8001-000000000015",
+      "sku": "PIP-CND-20",
+      "name": "Pipa conduit PVC 20 mm, 4 m",
+      "sell_unit": "batang",
+      "pack_size": null,
+      "pack_note": null,
+      "price_idr": 14000
+    },
+    {
+      "id": "00000000-0000-4000-8001-000000000016",
+      "sku": "KLM-PIP-20",
+      "name": "Klem pipa 20 mm",
+      "sell_unit": "box",
+      "pack_size": 100,
+      "pack_note": "1 box = 100 pcs",
+      "price_idr": 35000
+    },
+    {
+      "id": "00000000-0000-4000-8001-000000000017",
+      "sku": "ISO-TAP-BK",
+      "name": "Isolasi listrik hitam, 10 m",
+      "sell_unit": "roll",
+      "pack_size": null,
+      "pack_note": null,
+      "price_idr": 6500
+    },
+    {
+      "id": "00000000-0000-4000-8001-000000000018",
+      "sku": "FIT-E27-PL",
+      "name": "Fitting lampu E27 plafon",
+      "sell_unit": "pcs",
+      "pack_size": null,
+      "pack_note": null,
+      "price_idr": 7500
+    },
+    {
+      "id": "00000000-0000-4000-8001-000000000019",
+      "sku": "FSH-S6-100",
+      "name": "Fisher plastik S6",
+      "sell_unit": "box",
+      "pack_size": 100,
+      "pack_note": "1 box = 100 pcs",
+      "price_idr": 18000
+    }
+  ]
+}

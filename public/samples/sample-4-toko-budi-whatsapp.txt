@@ -1,0 +1,10 @@
+# Contoh fiktif / Fictional sample — Sample 4 (WhatsApp order)
+# Dari: Pak Budi, Toko Budi Elektrik — 16 Nov 2026, 08:12 WIB
+
+Pagi pak, mau order ya
+kabel nym 2x1.5 5 rol
+nym 3x2,5 2 rol
+mcb 10a 10 bh
+stop kontak arde 20 pcs
+lampu led 9w 3 dus
+tolong kirim besok ya, makasih
