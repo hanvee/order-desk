@@ -42,3 +42,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local v3 comparison screenshots (not part of the app)
+/v3-build-shots/
