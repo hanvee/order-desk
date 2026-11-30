@@ -1,0 +1,85 @@
+{
+  "customer_name": "Toko Budi Elektrik",
+  "po_number": null,
+  "po_date": "16 Nov 2026",
+  "currency": null,
+  "printed_total": null,
+  "notes": "tolong kirim besok ya",
+  "lines": [
+    {
+      "code": null,
+      "item_text": "kabel nym 2x1.5",
+      "qty": "5",
+      "unit": "rol",
+      "unit_price": null,
+      "line_total": null,
+      "page": "1",
+      "box": [
+        217,
+        18,
+        242,
+        253
+      ]
+    },
+    {
+      "code": null,
+      "item_text": "nym 3x2,5",
+      "qty": "2",
+      "unit": "rol",
+      "unit_price": null,
+      "line_total": null,
+      "page": "1",
+      "box": [
+        247,
+        18,
+        273,
+        206
+      ]
+    },
+    {
+      "code": null,
+      "item_text": "mcb 10a",
+      "qty": "10",
+      "unit": "bh",
+      "unit_price": null,
+      "line_total": null,
+      "page": "1",
+      "box": [
+        278,
+        18,
+        303,
+        174
+      ]
+    },
+    {
+      "code": null,
+      "item_text": "stop kontak arde",
+      "qty": "20",
+      "unit": "pcs",
+      "unit_price": null,
+      "line_total": null,
+      "page": "1",
+      "box": [
+        309,
+        18,
+        334,
+        243
+      ]
+    },
+    {
+      "code": null,
+      "item_text": "lampu led 9w",
+      "qty": "3",
+      "unit": "dus",
+      "unit_price": null,
+      "line_total": null,
+      "page": "1",
+      "box": [
+        339,
+        18,
+        364,
+        196
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "customer_name": "Toko Sumber Listrik",
+  "po_number": null,
+  "po_date": "15/11",
+  "currency": null,
+  "printed_total": null,
+  "notes": null,
+  "lines": [
+    {
+      "code": null,
+      "item_text": "Kabel NYA 1,5",
+      "qty": "5",
+      "unit": "rol",
+      "unit_price": null,
+      "line_total": null,
+      "page": "1",
+      "box": [
+        348,
+        110,
+        387,
+        484
+      ]
+    },
+    {
+      "code": null,
+      "item_text": "Klem pipa 20",
+      "qty": "2",
+      "unit": "dus",
+      "unit_price": null,
+      "line_total": null,
+      "page": "1",
+      "box": [
+        404,
+        110,
+        444,
+        491
+      ]
+    },
+    {
+      "code": null,
+      "item_text": "Saklar ganda",
+      "qty": null,
+      "unit": null,
+      "unit_price": null,
+      "line_total": null,
+      "page": "1",
+      "box": [
+        463,
+        107,
+        502,
+        490
+      ]
+    },
+    {
+      "code": null,
+      "item_text": "Fisher S6",
+      "qty": "3",
+      "unit": "dus",
+      "unit_price": null,
+      "line_total": null,
+      "page": "1",
+      "box": [
+        519,
+        107,
+        557,
+        429
+      ]
+    },
+    {
+      "code": null,
+      "item_text": "Lampu 12W",
+      "qty": "2",
+      "unit": "lusin",
+      "unit_price": null,
+      "line_total": null,
+      "page": "1",
+      "box": [
+        576,
+        105,
+        614,
+        474
+      ]
+    }
+  ]
+}

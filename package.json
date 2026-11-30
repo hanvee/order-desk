@@ -8,9 +8,11 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
-    "generate:samples": "node scripts/generate-samples.mjs"
+    "generate:samples": "node scripts/generate-samples.mjs",
+    "extract:samples": "node scripts/run-extract-samples.mjs"
   },
   "dependencies": {
+    "@google/genai": "^3.6.1",
     "@supabase/supabase-js": "^2.119.2",
     "next": "16.4.6",
     "react": "19.3.0",

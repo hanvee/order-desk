@@ -40,3 +40,4 @@ Drop in a customer order (PDF, photo, or WhatsApp text). Get a checked order mat
 - `npm run typecheck` — run TypeScript compiler check (`tsc --noEmit`)
 - `npm run build` — production build check
 - `npm run generate:samples` — regenerate `public/samples/contoh-daftar-barang.xlsx`, `public/samples/contoh-daftar-barang-salah.csv`, WhatsApp text samples, and `supabase/seed.sql` from `src/data/catalogue.json` and `src/data/samples.json`
+- `npm run extract:samples` — POST the 5 sample orders to `POST /api/extract` (dev server) and save checked JSON under `src/data/extractions/`

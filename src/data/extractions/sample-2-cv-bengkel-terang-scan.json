@@ -1,0 +1,85 @@
+{
+  "customer_name": "CV BENGKEL TERANG",
+  "po_number": "0087/BT/XI/26",
+  "po_date": "14 Nov 2026",
+  "currency": null,
+  "printed_total": "3.783.000",
+  "notes": null,
+  "lines": [
+    {
+      "code": null,
+      "item_text": "Lampu LED 9 Watt putih",
+      "qty": "50",
+      "unit": "pcs",
+      "unit_price": "22.000",
+      "line_total": "1.100.000",
+      "page": "1",
+      "box": [
+        378,
+        62,
+        417,
+        933
+      ]
+    },
+    {
+      "code": null,
+      "item_text": "LED Tube T8 18W 120cm",
+      "qty": "30",
+      "unit": "pcs",
+      "unit_price": "45.000",
+      "line_total": "1.530.000",
+      "page": "1",
+      "box": [
+        412,
+        62,
+        448,
+        933
+      ]
+    },
+    {
+      "code": null,
+      "item_text": "MCB 16A 1P",
+      "qty": "12",
+      "unit": "pcs",
+      "unit_price": "54.000",
+      "line_total": "648.000",
+      "page": "1",
+      "box": [
+        442,
+        62,
+        479,
+        933
+      ]
+    },
+    {
+      "code": null,
+      "item_text": "Isolasi hitam",
+      "qty": "20",
+      "unit": "rol",
+      "unit_price": "6.500",
+      "line_total": "130.000",
+      "page": "1",
+      "box": [
+        473,
+        62,
+        508,
+        933
+      ]
+    },
+    {
+      "code": null,
+      "item_text": "Fitting plafon E27",
+      "qty": "50",
+      "unit": "pcs",
+      "unit_price": "7.500",
+      "line_total": "375.000",
+      "page": "1",
+      "box": [
+        503,
+        62,
+        539,
+        933
+      ]
+    }
+  ]
+}

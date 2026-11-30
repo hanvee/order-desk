@@ -1,0 +1,100 @@
+{
+  "customer_name": "PT Terang Contoh Elektrik",
+  "po_number": "GR/PO/2026/0141",
+  "po_date": "12 Nov 2026",
+  "currency": "IDR (Before PPN)",
+  "printed_total": "9,486,000",
+  "notes": null,
+  "lines": [
+    {
+      "code": "CBL-NYM-215",
+      "item_text": "Kabel NYM 2x1.5",
+      "qty": "10",
+      "unit": "roll",
+      "unit_price": "485,000",
+      "line_total": "4,850,000",
+      "page": "1",
+      "box": [
+        292,
+        96,
+        345,
+        891
+      ]
+    },
+    {
+      "code": "MCB-1P-10",
+      "item_text": "MCB 10A",
+      "qty": "24",
+      "unit": "pcs",
+      "unit_price": "52,000",
+      "line_total": "1,248,000",
+      "page": "1",
+      "box": [
+        363,
+        95,
+        383,
+        891
+      ]
+    },
+    {
+      "code": "SKT-1G",
+      "item_text": "Saklar tunggal",
+      "qty": "40",
+      "unit": "pcs",
+      "unit_price": "18,500",
+      "line_total": "740,000",
+      "page": "1",
+      "box": [
+        403,
+        96,
+        434,
+        891
+      ]
+    },
+    {
+      "code": "STK-ARD-1G",
+      "item_text": "Stop kontak arde",
+      "qty": "40",
+      "unit": "pcs",
+      "unit_price": "21,000",
+      "line_total": "840,000",
+      "page": "1",
+      "box": [
+        453,
+        96,
+        506,
+        891
+      ]
+    },
+    {
+      "code": "BOX-MCB-4",
+      "item_text": "Box MCB 4 grup",
+      "qty": "6",
+      "unit": "pcs",
+      "unit_price": "68,000",
+      "line_total": "408,000",
+      "page": "1",
+      "box": [
+        523,
+        96,
+        555,
+        891
+      ]
+    },
+    {
+      "code": "PIP-CND-20",
+      "item_text": "Pipa conduit 20mm",
+      "qty": "100",
+      "unit": "batang",
+      "unit_price": "14,000",
+      "line_total": "1,400,000",
+      "page": "1",
+      "box": [
+        574,
+        96,
+        626,
+        891
+      ]
+    }
+  ]
+}
