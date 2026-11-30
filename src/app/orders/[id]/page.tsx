@@ -148,6 +148,11 @@ export default async function OrderDetailPage({
               <div>
                 <div className="b">{line.product_name ?? line.raw_item_text}</div>
                 <div className="sub">Customer wrote: {wrote}</div>
+                {line.reasons[0] ? (
+                  <div className={`sub${line.state === 'error' ? ' tx-er' : ''}`}>
+                    {line.reasons[0]}
+                  </div>
+                ) : null}
               </div>
               <div className="num">
                 {line.qty !== null ? `${line.qty} ${line.unit ?? ''}`.trim() : '?'}

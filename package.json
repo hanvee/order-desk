@@ -9,7 +9,8 @@
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "generate:samples": "node scripts/generate-samples.mjs",
-    "extract:samples": "node scripts/run-extract-samples.mjs"
+    "extract:samples": "node scripts/run-extract-samples.mjs",
+    "test": "tsx --test src/lib/parse.test.ts"
   },
   "dependencies": {
     "@google/genai": "^3.6.1",
@@ -27,6 +28,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
     "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
     "typescript": "^5"
   }
 }

@@ -1,4 +1,5 @@
 import samplesJson from '@/data/samples.json';
+import { applyMathChecksToOrder } from './math';
 import { getSupabaseServerClient } from './supabase/server';
 import type { LineState, MatchLayer, SourceType } from './supabase/types';
 
@@ -188,7 +189,7 @@ export async function getOrdersData(): Promise<{
 
   const orders: SampleOrder[] = orderRows.map((order, idx) => {
     const presentation = samplePresentationById.get(order.id);
-    return {
+    return applyMathChecksToOrder({
       id: order.id,
       sample_number: presentation?.sample_number ?? idx + 1,
       source_label: order.source_label ?? `Sample ${idx + 1}`,
@@ -204,7 +205,7 @@ export async function getOrdersData(): Promise<{
       notes: order.notes,
       status: order.status,
       lines: linesByOrder.get(order.id) ?? [],
-    };
+    });
   });
 
   return { orders, source: 'supabase' };
