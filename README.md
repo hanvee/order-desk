@@ -4,7 +4,7 @@ Drop in a customer order (PDF, photo, or WhatsApp text). Get a checked order mat
 
 > **Sample data notice:** Built-in data is fictional (`PT Terang Contoh Elektrik`, *Contoh fiktif / Fictional sample*). Do not upload real customer orders or real price lists in Live Mode.
 
-## Local setup (no keys needed for Sample Mode)
+## Local setup
 
 1. Install dependencies:
 
@@ -12,29 +12,26 @@ Drop in a customer order (PDF, photo, or WhatsApp text). Get a checked order mat
    npm install
    ```
 
-2. Run the app locally (works immediately with static sample JSON):
-
-   ```bash
-   npm run dev
-   ```
-
-   Open [http://localhost:3000](http://localhost:3000).
-
-## Connecting Supabase (recommended before Day 3)
-
-1. Copy `.env.example` to `.env.local`:
+2. Copy `.env.example` to `.env.local` and fill in your Supabase keys:
 
    ```bash
    cp .env.example .env.local
    ```
 
-2. Fill in `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, and `SUPABASE_SERVICE_ROLE_KEY` from your Supabase project.
+   Set `NEXT_PUBLIC_SUPABASE_URL` to the project origin only (`https://xxxx.supabase.co`). Do not include `/rest/v1` — the client adds that path itself. The newer `sb_publishable_` / `sb_secret_` keys work, as do the classic JWT anon / service_role keys.
+
 3. Run the migrations in order in the Supabase SQL Editor (or via Supabase CLI):
    - `supabase/migrations/202611250001_initial_schema.sql`
    - `supabase/migrations/202611250002_rls_policies.sql`
    - `supabase/seed.sql` (loads the 19 sample products, 4 sample customers, 5 sample orders with 26 lines, and default `business_settings`)
 
-Once configured, `/` and `/products` automatically read the seeded Sample Mode rows from Supabase instead of the local JSON fallback.
+4. Start the app:
+
+   ```bash
+   npm run dev
+   ```
+
+   Open [http://localhost:3000](http://localhost:3000). `/` and `/products` read the seeded Sample Mode rows from Supabase. If the connection fails, the pages show a clear error instead of falling back to local JSON.
 
 ## Scripts
 

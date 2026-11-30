@@ -1,7 +1,13 @@
-import catalogueJson from '@/data/catalogue.json';
 import samplesJson from '@/data/samples.json';
 import { getSupabaseServerClient } from './supabase/server';
 import type { LineState, MatchLayer, SourceType } from './supabase/types';
+
+export class DataStoreError extends Error {
+  constructor(message: string, options?: { cause?: unknown }) {
+    super(message, options);
+    this.name = 'DataStoreError';
+  }
+}
 
 export interface SampleProduct {
   id: string;
@@ -55,125 +61,162 @@ export interface SampleOrder {
   lines: SampleOrderLine[];
 }
 
+interface SamplePresentation {
+  id: string;
+  sample_number: number;
+  subtitle: string;
+  source_file: string;
+}
+
+const samplePresentationById = new Map(
+  (samplesJson.orders as SamplePresentation[]).map((order) => [order.id, order]),
+);
+
+function requireClient() {
+  const supabase = getSupabaseServerClient();
+  if (!supabase) {
+    throw new DataStoreError(
+      'Supabase is not configured. Add NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_ANON_KEY to .env.local.',
+    );
+  }
+  return supabase;
+}
+
+function throwQueryError(label: string, message: string | null): never {
+  throw new DataStoreError(
+    message
+      ? `Could not load ${label} from Supabase: ${message}`
+      : `Could not load ${label} from Supabase.`,
+  );
+}
+
 export async function getProductsData(): Promise<{
   products: SampleProduct[];
-  source: 'supabase' | 'local';
+  source: 'supabase';
 }> {
-  const supabase = getSupabaseServerClient();
-  if (supabase) {
-    try {
-      const { data, error } = await supabase
-        .from('products')
-        .select('id, sku, name, sell_unit, pack_size, pack_note, price_idr')
-        .is('import_id', null)
-        .order('id', { ascending: true });
+  const supabase = requireClient();
+  const { data, error } = await supabase
+    .from('products')
+    .select('id, sku, name, sell_unit, pack_size, pack_note, price_idr')
+    .is('import_id', null)
+    .order('id', { ascending: true });
 
-      if (!error && data && data.length > 0) {
-        return { products: data, source: 'supabase' };
-      }
-    } catch {
-      // Fall back to static sample catalogue when local DB is not running yet
-    }
+  if (error) {
+    throwQueryError('products', error.message);
+  }
+  if (!data || data.length === 0) {
+    throw new DataStoreError(
+      'No sample products found in Supabase. Run supabase/seed.sql in the SQL Editor.',
+    );
   }
 
-  return {
-    products: catalogueJson.products,
-    source: 'local',
-  };
+  return { products: data, source: 'supabase' };
 }
 
 export async function getOrdersData(): Promise<{
   orders: SampleOrder[];
-  source: 'supabase' | 'local';
+  source: 'supabase';
 }> {
-  const localOrders = samplesJson.orders as SampleOrder[];
-  const localById = new Map(localOrders.map((o) => [o.id, o]));
-  const productById = new Map(catalogueJson.products.map((p) => [p.id, p]));
+  const supabase = requireClient();
 
-  const supabase = getSupabaseServerClient();
-  if (supabase) {
-    try {
-      const { data: orderRows, error: orderErr } = await supabase
-        .from('orders')
-        .select('*')
-        .eq('mode', 'sample')
-        .eq('session_id', 'sample')
-        .order('id', { ascending: true });
+  const { data: productRows, error: productErr } = await supabase
+    .from('products')
+    .select('id, sku, name')
+    .is('import_id', null);
 
-      const { data: lineRows, error: lineErr } = await supabase
-        .from('order_lines')
-        .select('*')
-        .order('line_no', { ascending: true });
-
-      if (!orderErr && !lineErr && orderRows && orderRows.length > 0 && lineRows) {
-        const linesByOrder = new Map<string, SampleOrderLine[]>();
-        for (const l of lineRows) {
-          const prod = l.product_id ? productById.get(l.product_id) : undefined;
-          const list = linesByOrder.get(l.order_id) ?? [];
-          list.push({
-            id: l.id,
-            line_no: l.line_no,
-            raw_code: l.raw_code,
-            raw_item_text: l.raw_item_text,
-            raw_qty: l.raw_qty,
-            raw_unit: l.raw_unit,
-            raw_unit_price: l.raw_unit_price,
-            raw_line_total: l.raw_line_total,
-            qty: l.qty !== null ? Number(l.qty) : null,
-            unit: l.unit,
-            unit_price: l.unit_price,
-            line_total: l.line_total,
-            product_id: l.product_id,
-            sku: prod?.sku ?? l.raw_code ?? null,
-            product_name: prod?.name ?? null,
-            match_layer: l.match_layer,
-            match_score: l.match_score !== null ? Number(l.match_score) : null,
-            state: l.state,
-            reasons: Array.isArray(l.reasons) ? l.reasons : [],
-            source_page: l.source_page,
-            source_box: Array.isArray(l.source_box) ? l.source_box : null,
-          });
-          linesByOrder.set(l.order_id, list);
-        }
-
-        const mapped: SampleOrder[] = orderRows.map((o, idx) => {
-          const fallback = localById.get(o.id);
-          return {
-            id: o.id,
-            sample_number: fallback?.sample_number ?? idx + 1,
-            source_label: o.source_label ?? `Sample ${idx + 1}`,
-            subtitle: fallback?.subtitle ?? o.source_type,
-            source_type: o.source_type,
-            source_file: fallback?.source_file ?? '',
-            customer_key: o.customer_key,
-            customer_name: o.customer_name,
-            po_number: o.po_number,
-            po_date: o.po_date,
-            printed_total: o.printed_total,
-            computed_total: o.computed_total,
-            notes: o.notes,
-            status: o.status,
-            lines: linesByOrder.get(o.id) ?? fallback?.lines ?? [],
-          };
-        });
-
-        return { orders: mapped, source: 'supabase' };
-      }
-    } catch {
-      // Fall back to static sample data when Supabase isn't configured yet
-    }
+  if (productErr) {
+    throwQueryError('products', productErr.message);
   }
 
-  return { orders: localOrders, source: 'local' };
+  const { data: orderRows, error: orderErr } = await supabase
+    .from('orders')
+    .select('*')
+    .eq('mode', 'sample')
+    .eq('session_id', 'sample')
+    .order('id', { ascending: true });
+
+  if (orderErr) {
+    throwQueryError('orders', orderErr.message);
+  }
+
+  const { data: lineRows, error: lineErr } = await supabase
+    .from('order_lines')
+    .select('*')
+    .order('line_no', { ascending: true });
+
+  if (lineErr) {
+    throwQueryError('order lines', lineErr.message);
+  }
+
+  if (!orderRows || orderRows.length === 0) {
+    throw new DataStoreError(
+      'No sample orders found in Supabase. Run supabase/seed.sql in the SQL Editor.',
+    );
+  }
+
+  const productById = new Map((productRows ?? []).map((product) => [product.id, product]));
+  const linesByOrder = new Map<string, SampleOrderLine[]>();
+
+  for (const line of lineRows ?? []) {
+    const prod = line.product_id ? productById.get(line.product_id) : undefined;
+    const list = linesByOrder.get(line.order_id) ?? [];
+    list.push({
+      id: line.id,
+      line_no: line.line_no,
+      raw_code: line.raw_code,
+      raw_item_text: line.raw_item_text,
+      raw_qty: line.raw_qty,
+      raw_unit: line.raw_unit,
+      raw_unit_price: line.raw_unit_price,
+      raw_line_total: line.raw_line_total,
+      qty: line.qty !== null ? Number(line.qty) : null,
+      unit: line.unit,
+      unit_price: line.unit_price,
+      line_total: line.line_total,
+      product_id: line.product_id,
+      sku: prod?.sku ?? line.raw_code ?? null,
+      product_name: prod?.name ?? null,
+      match_layer: line.match_layer,
+      match_score: line.match_score !== null ? Number(line.match_score) : null,
+      state: line.state,
+      reasons: Array.isArray(line.reasons) ? line.reasons : [],
+      source_page: line.source_page,
+      source_box: Array.isArray(line.source_box) ? line.source_box : null,
+    });
+    linesByOrder.set(line.order_id, list);
+  }
+
+  const orders: SampleOrder[] = orderRows.map((order, idx) => {
+    const presentation = samplePresentationById.get(order.id);
+    return {
+      id: order.id,
+      sample_number: presentation?.sample_number ?? idx + 1,
+      source_label: order.source_label ?? `Sample ${idx + 1}`,
+      subtitle: presentation?.subtitle ?? order.source_type,
+      source_type: order.source_type,
+      source_file: presentation?.source_file ?? '',
+      customer_key: order.customer_key,
+      customer_name: order.customer_name,
+      po_number: order.po_number,
+      po_date: order.po_date,
+      printed_total: order.printed_total,
+      computed_total: order.computed_total,
+      notes: order.notes,
+      status: order.status,
+      lines: linesByOrder.get(order.id) ?? [],
+    };
+  });
+
+  return { orders, source: 'supabase' };
 }
 
 export async function getOrderById(id: string): Promise<{
   order: SampleOrder | null;
-  source: 'supabase' | 'local';
+  source: 'supabase';
 }> {
   const { orders, source } = await getOrdersData();
   return {
-    order: orders.find((o) => o.id === id) ?? null,
+    order: orders.find((order) => order.id === id) ?? null,
     source,
   };
 }

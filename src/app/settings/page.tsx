@@ -1,9 +1,33 @@
-import { isSupabaseConfigured } from '@/lib/supabase/server';
+import { getSupabaseServerClient, isSupabaseConfigured } from '@/lib/supabase/server';
 
 export const dynamic = 'force-dynamic';
 
-export default function SettingsPage() {
+export default async function SettingsPage() {
   const supabaseReady = isSupabaseConfigured();
+  let statusLabel = 'Not configured';
+  let statusClass = 'un';
+  let detail =
+    'Add NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_ANON_KEY to .env.local.';
+
+  if (supabaseReady) {
+    const supabase = getSupabaseServerClient();
+    if (supabase) {
+      const { count, error } = await supabase
+        .from('products')
+        .select('id', { count: 'exact', head: true })
+        .is('import_id', null);
+
+      if (error) {
+        statusLabel = 'Unreachable';
+        statusClass = 'er';
+        detail = error.message;
+      } else {
+        statusLabel = 'Connected';
+        statusClass = 'ok';
+        detail = `${count ?? 0} sample products reachable from Supabase.`;
+      }
+    }
+  }
 
   return (
     <div className="lst">
@@ -21,12 +45,12 @@ export default function SettingsPage() {
           <div>
             <div className="b s15">Supabase connection</div>
             <div className="s14 t2" style={{ marginTop: 2 }}>
-              Reads sample catalogue and orders from Supabase when keys are set in .env.local.
+              {detail}
             </div>
           </div>
-          <span className={`st ${supabaseReady ? 'ok' : 'un'}`}>
+          <span className={`st ${statusClass}`}>
             <i />
-            {supabaseReady ? 'Configured' : 'Using local JSON fallback'}
+            {statusLabel}
           </span>
         </div>
 
